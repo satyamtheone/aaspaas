@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Nearby Aid Now",
+    "slug": "nearby-aid-now",
+    "scheme": "nearbyaidnow",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.nearbyaidnow.app",
+      "icon": "./assets/brand/android.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/android.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.nearbyaidnow.app",
+      "icon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-location",
+      "expo-image-picker",
+      "expo-video",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "imageWidth": 112,
+          "ios": {
+            "image": "./assets/brand/splash-ios.png",
+            "imageWidth": 112,
+            "backgroundColor": "#ffffff"
+          },
+          "android": {
+            "image": "./assets/brand/splash-android.png",
+            "imageWidth": 112,
+            "backgroundColor": "#ffffff"
+          }
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png",
+    "web": {
+      "favicon": "./assets/brand/mark.png"
+    }
+  }
+}
